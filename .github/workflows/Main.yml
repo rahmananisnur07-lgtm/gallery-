@@ -36,6 +36,6 @@ with:
 java-version: '17'
 distribution: 'temurin'
 ​name: Build with Gradle
-run: ./gradlew build
+run:| ./gradlew build
           echo Add other actions to build,
           echo test, and deploy your project.
