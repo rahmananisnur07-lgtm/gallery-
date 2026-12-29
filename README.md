@@ -1,1 +1,1 @@
-# gallery-
+# MAVORYN Gallery 2.1.0 (rebuilt from PDF spec)\nOpen in Android Studio, sync Gradle, Run, or Build > Build APK. Debug APK: app/build/outputs/apk/debug/app-debug.apk\n
